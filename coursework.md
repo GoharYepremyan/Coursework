@@ -35,7 +35,7 @@
 ---
 <div align="center">
 
-![Հակադիաբետիկ դեղամիջոցների վաճառք](images/Picture1.png)
+![Հակադիաբետիկ դեղամիջոցների վաճառք](images/coursework/Australian_antidiabetic_drug_sales.png)
 **Նկար 1**  
 
 </div>
